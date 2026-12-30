@@ -1,13 +1,35 @@
-# Audit desk · offline edition
+# Audit Desk
 
-Download index.html and open it in a current desktop browser. No server or credentials required. Use Load steel mill example for a four-day training scenario. New audit starts a separate plan.
+[![tests](https://github.com/manuarhosen/iso-audit-management/actions/workflows/tests.yml/badge.svg)](https://github.com/manuarhosen/iso-audit-management/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
-1. Agree the standards, editions, boundaries, roles and objectives with the audit client.
-2. Schedule interviews and samples. Times are local to the audited site. Overlap checks compare named auditors within this audit.
-3. Record objective evidence and references. Connect each finding to its evidence ID.
-4. Assign an owner and due date. Record immediate correction, cause, corrective action and effectiveness before closing an NCR.
-5. Print the report to PDF. Export each audit separately as JSON. Import creates a separate copy.
+A small, free page to practise a management system audit from start to finish: **audit plan → schedule → evidence → findings → corrective actions → report**.
 
-Browser storage is local, unencrypted and device-specific. Export regularly and keep backups in approved storage. The log is editable and does not establish formal sign-off. This personal training and planning tool provides no access control, multi-user sync, independent approvals or immutable retention. Keep actual organisational evidence in your approved records system.
+![Audit Desk with the training example](screenshot.png)
 
-Run node verify.mjs and python browser_test.py with Playwright and Chrome. Never commit actual audit records.
+**Live page:** https://manuarhosen.github.io/iso-audit-management/
+
+## Try it in one minute
+
+1. Open the page and click **Load steel mill example**. It is a four-day training audit of a fictional steel mill.
+2. Open **Findings & actions**. Finding F-001 is linked to evidence E-001: a lot was sent out with no final inspection record.
+3. Click **Edit** and try to close the finding. The page stops you until the correction, cause, corrective action, proof that it worked, verifier and date are filled in.
+4. Open **Report** and print it or save it as a PDF.
+
+## What it checks
+
+- Every finding must point to an evidence record
+- A nonconformity cannot be closed with missing follow-up
+- One auditor cannot have two sessions at the same time
+- Open actions past their due date are marked overdue
+
+## Important
+
+- **Training and practice only.** The example mill, lot and records are made up (DEMO-...).
+- Your entries stay in your own browser. They are not encrypted and are not sent anywhere. Use **Export backup** to keep a copy.
+- The change log can be edited and is not a formal sign-off. Keep real audit records in your approved system, and never upload them here.
+- No text from the ISO standards is included. Use your own copy, in the edition named in your audit agreement.
+
+Run the tests with `node verify.mjs` and `python browser_test.py` (needs Playwright and Chrome).
+
+---
+Made by **Manuar Hosen Khan** - QA/QC & QHSE Documentation · [manuarhosen.com](https://manuarhosen.com) · [LinkedIn](https://www.linkedin.com/in/manuarhosen) · MIT licence
